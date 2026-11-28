@@ -1,6 +1,6 @@
 # Nathan Tu
 
-Economics and Philosophy at the University of Washington (graduating March 2027). I work as an analyst at an economic consulting firm, turning employee pay, benefits and payroll records into litigation damages models, and as a research assistant in political science, rebuilding published models from raw data.
+Economics and Philosophy at the University of Washington (graduating March 2027). I work as an analyst at an economic consulting firm, building economic damages models for employment, wrongful death and personal injury cases from earnings, benefits, pension and life care records, and as a research assistant in political science, rebuilding published models from raw data.
 
 I like building the tool that checks the analysis as much as doing the analysis.
 
